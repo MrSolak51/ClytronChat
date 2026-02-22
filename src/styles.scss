@@ -1,1 +1,10 @@
-/* You can add global styles to this file, and also import other style files */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+// Kendi özel stillerini SCSS formatında yazmaya devam edebilirsin
+body {
+  @apply bg-gray-100; // Tailwind'in utility'lerini SCSS içinde @apply ile kullanabilirsin
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+}
